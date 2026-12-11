@@ -10,7 +10,7 @@
 
 [Website](https://anujkp.dev) · [GitHub](https://github.com/anujkumarprasad) · [Gitea](https://git.anujkp.dev/anujkp?tab=repositories) · [Email](mailto:admin@anujkp.dev)
 
-_Last updated: 24 Nov 2026_
+_Last updated: 11 Dec 2026_
 
 </div>
 
